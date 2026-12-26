@@ -113,6 +113,21 @@
   ],
   "personalProjects": [
     {
+      "name": "Arcer",
+      "logo": "images/engineering/arcer_logo.png",
+      "alt": "Arcer Logo",
+      "role": "Brings Arc's best tab features to Chrome",
+      "duration": "Dec 2026",
+      "links": [
+        {
+          "type": "github",
+          "url": "https://github.com/vikramanantha/arcer"
+        }
+      ],
+      "description": "<p>A Chrome extension that recreates my favorite parts of the Arc browser. Ctrl+Tab goes through tabs in the order you last used them, and Cmd+T opens a glass search bar over the page you're on instead of a blank tab.</p><ul><li>Built with plain <b>JavaScript</b> on Chrome's <b>Manifest V3</b> extension APIs, with no build step or dependencies.</li><li>Typing the link of a tab that's already open offers to switch to it instead of opening a duplicate.</li><li>Type a site and press Tab to search it directly. It uses the site's own search page when it knows it, and a <b>site:</b> search for any other domain.</li><li>On pages where Chrome blocks overlays, the panel opens in a temporary tab over a snapshot of the page, so it looks the same.</li></ul>",
+      "images": []
+    },
+    {
       "name": "Notcher",
       "logo": "images/engineering/notcher_logo.png",
       "alt": "Notcher Logo",
